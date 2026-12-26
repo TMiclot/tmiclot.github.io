@@ -1,1 +1,1 @@
-import{a as r,b as e}from"https://tmiclot.github.io/book//build/_shared/chunk-AATLEN4A.js";import"https://tmiclot.github.io/book//build/_shared/chunk-GEZIJWLJ.js";import"https://tmiclot.github.io/book//build/_shared/chunk-RAQ24GF6.js";export{r as RadarModule,e as createRadarServices};
+import{a as r,b as e}from"https://tmiclot.github.io/book/build/_shared/chunk-AATLEN4A.js";import"https://tmiclot.github.io/book/build/_shared/chunk-GEZIJWLJ.js";import"https://tmiclot.github.io/book/build/_shared/chunk-RAQ24GF6.js";export{r as RadarModule,e as createRadarServices};
