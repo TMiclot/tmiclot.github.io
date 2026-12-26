@@ -1,0 +1,98 @@
+/* Luciole font (SIL OFL) — place the .woff2 files in static/fonts/ */
+@font-face {
+  font-family: "Luciole";
+  src: url("/fonts/Luciole-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Luciole";
+  src: url("/fonts/Luciole-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Luciole";
+  src: url("/fonts/Luciole-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --accent: #1a5fb4;
+  --text: #222;
+  --bg: #fff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Luciole", "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 2rem;
+  background: var(--accent);
+}
+.logo { height: 48px; }
+nav a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+}
+nav a:hover { text-decoration: underline; }
+main { max-width: 900px; margin: 0 auto; padding: 2rem; }
+footer {
+  border-top: 1px solid #ddd;
+  text-align: center;
+  padding: 1rem;
+  color: #666;
+}
+
+/* CV page — modern layout */
+.cv-profile {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  background: linear-gradient(135deg, #1a5fb4 0%, #3584e4 100%);
+  color: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 14px rgba(26, 95, 180, .25);
+}
+.cv-photo {
+  width: 140px;
+  height: 168px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, .6);
+  flex-shrink: 0;
+}
+.cv-name { margin: 0 0 .3rem; font-size: 2rem; }
+.cv-tagline { margin: 0; opacity: .9; font-size: 1.05rem; }
+article h1 { text-align: center; }
+article h2 {
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: .3rem;
+  margin-top: 2rem;
+}
+article h2:first-child { margin-top: 0; }
+article ul { list-style: none; padding: 0; }
+article li {
+  padding: .55rem 0 .55rem 8rem;
+  text-indent: -4rem;
+  border-left: 3px solid #d5e3f5;
+  margin-bottom: .5rem;
+}
+article li strong { color: var(--accent); }
+article li:hover { border-left-color: var(--accent); background: #f4f8fd; }

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Home on Research group website</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content in Home on Research group website</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Contacts</title>
+      <link>http://localhost:1313/contacts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/contacts/</guid>
+      <description> Email: tom.miclot@u-paris.fr Address: Laboratoire ITODYS - UMR7086 Bâtiment Lavoisier 15, rue Jean-Antoine de Baïf 75013 Paris France </description>
+    </item>
+    <item>
+      <title>CV</title>
+      <link>http://localhost:1313/cv/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/cv/</guid>
+      <description>GitHub — Google Scholar — OrCID — ResaershGate — LinkedIn&#xA;Current position 2025 — Researcher at the CNRS Laboratoire ITODYS UMR-7086, Université Paris Cité, Paris, France Diplomas 2022 — Ph.D. in Chemistry (International cotutelle) Laboratoire de Physique et Chimie Théorique UMR-7019, Vandoeuvre-lès-Nancy, France Dipartimento di Scienze e Tecnologie Biologiche Chimiche e Farmaceutiche, Palermo, Italy 2020 — Master in Epistemology and History of Sciences Université de Lorraine, Vandoeuvre-lès-Nancy, France 2019 — Master in Biotechnologies Université de Lorraine, Vandoeuvre-lès-Nancy, France 2017 — Bachelor in Life Science Université de Lorraine, Vandoeuvre-lès-Nancy, France 2016 — General university studies program in Biology (DEUG) Université de Lorraine, Vandoeuvre-lès-Nancy, France 2015 — Technician&amp;rsquo;s certificate in Biotechnologies (BTS) Lycée Stanislas, Villers-lès-Nancy, France 2013 — Baccalaureate in Laboratory Science and Technology Lycée Louis-Vincent, Metz, France Research experience 2023/01 – 2024/12 — Postdoc J.</description>
+    </item>
+    <item>
+      <title>Gallery</title>
+      <link>http://localhost:1313/gallery/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/gallery/</guid>
+      <description>🏗️ Currently under construction! 🚧</description>
+    </item>
+    <item>
+      <title>Openings</title>
+      <link>http://localhost:1313/openings/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/openings/</guid>
+      <description>🎓 Are you fascinated by the invisible dialogue between molecules? Do you enjoy building and exploring molecular systems on a computer? Would you like to combine theoretical chemistry, physics, and artificial intelligence to decipher how venoms and toxins act at the molecular level, and to help design new proteins and biosensors?&#xA;🧪 🖥️ 🧬 We are a research group that uses theoretical chemistry simulations and machine-learning approaches to study molecular interactions at the atomic scale: protein–protein, protein–ligand binding, as well as protein–surface interactions and more.</description>
+    </item>
+    <item>
+      <title>Outreach</title>
+      <link>http://localhost:1313/outreach/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/outreach/</guid>
+      <description>Université Paris Cité news involving Tom Miclot 2025/01/17 — Bienvenue Tom Miclot Portraits and Interviews with Tom Miclot 2023/10/28 — Tom MICLOT, Co-tutelle internationale &amp;amp; Etude de la stabilité du génome 2023/10/26 — #Prix de thèse 2023 : Tom Miclot – École doctorale C2MP 2020/11/03 — [Rencontre] Tom Miclot, doctorant au Laboratoire de physique et chimie théoriques </description>
+    </item>
+    <item>
+      <title>Publications</title>
+      <link>http://localhost:1313/publications/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publications/</guid>
+      <description>Publications are numbered starting with 1 for the most recent one.&#xA;Scientific journal articles Abdel-Rahman, S. A., Monari, A., Miclot, T., Barbault, F., &amp;amp; Gabr, M. T. (2026). Targeting the myeloid immune checkpoint ILT3 (LILRB4) with small molecules enables reprogramming of suppressive tumor immunity. European Journal of Medicinal Chemistry, 319, 119295. https://doi.org/10.1016/j.ejmech.2026.119295&#xA;Miclot, T., &amp;amp; Timr, S. (2026). Beyond contacts: The important role of the support region in protein complex assembly.</description>
+    </item>
+    <item>
+      <title>Research</title>
+      <link>http://localhost:1313/research/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/</guid>
+      <description>Our field The Miclot Group, based at the ITODYS laboratory (Interfaces, Traitements, Organisation et Dynamique des Systèmes — UMR 7086, CNRS – Université Paris Cité), uses theoretical chemistry and molecular simulation to understand and engineer molecular interactions at the atomic scale.&#xA;We combine molecular dynamics, docking, quantum mechanics/molecular mechanics calculations, free-energy methods, and machine-learning approaches to study how biomolecules recognize one another and interact with surfaces, and to design new functional biomolecules and devices.</description>
+    </item>
+    <item>
+      <title>Softwares</title>
+      <link>http://localhost:1313/softwares/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/softwares/</guid>
+      <description>Molecular InteraCtion anaLysis tOolkiT — MICLOT MICLOT (Molecular InteraCtion anaLysis tOolkiT) is a collection of tools for analyzing protein-protein interactions in PDB files as well as MD simulations.&#xA;It was designed as a Python package to be integrated into user scripts, with the goal of providing a simple and flexible user experience with efficient tools. MICLOT comprises several key components: a database, energy calculation, identification of the non-bonding interactions,detection Cys-Cys bridges, a many set of utilities to work with structures.</description>
+    </item>
+    <item>
+      <title>Team</title>
+      <link>http://localhost:1313/team/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/team/</guid>
+      <description>Principal Investigator Tom MICLOT&#xA;Postdoctoral fellows / Associate scientists -&#xA;Ph.D. students -&#xA;Undergraduate students -&#xA;Visiting Researcher 2026/05/28 — Manuela BERTO PUCCA, São Paulo State University (UNESP), Brazil Seminar Former group members 2026 — Jenny EHLES, Master (Université Paris Cité), 6 months Now Ph.D student at ITODYS laboratory, Université Paris Cité 2026 — Melly LAROCHE, Bachelor (Université de Toulouse), 2 months 2026 — Christine WENG, Bachelor (Université Paris Cité), 2 months 2025 — Sarah AMIMER, Bachelor (Université Paris Cité), 2 months </description>
+    </item>
+  </channel>
+</rss>

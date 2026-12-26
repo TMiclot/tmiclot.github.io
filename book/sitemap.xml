@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>http://localhost:3000</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/glossary</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/element-properties</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/aa-properties</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/aa-cyscys-bridges</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/nonbonding-interactions</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/free-energy</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/mdq</loc>
+  </url>
+</urlset>
