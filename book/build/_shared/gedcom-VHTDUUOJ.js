@@ -1,1 +1,1 @@
-import{a}from"/book//build/_shared/chunk-WIMU3N5T.js";import"/book//build/_shared/chunk-RAQ24GF6.js";export default a();
+import{a}from"https://tmiclot.github.io/book//build/_shared/chunk-WIMU3N5T.js";import"https://tmiclot.github.io/book//build/_shared/chunk-RAQ24GF6.js";export default a();

@@ -1,1 +1,1 @@
-import{a}from"/book//build/_shared/chunk-WEQWCJAS.js";import"/book//build/_shared/chunk-NFGD4Z3L.js";import"/book//build/_shared/chunk-DEQLTPBL.js";import"/book//build/_shared/chunk-RAQ24GF6.js";export default a();
+import{a}from"https://tmiclot.github.io/book//build/_shared/chunk-WEQWCJAS.js";import"https://tmiclot.github.io/book//build/_shared/chunk-NFGD4Z3L.js";import"https://tmiclot.github.io/book//build/_shared/chunk-DEQLTPBL.js";import"https://tmiclot.github.io/book//build/_shared/chunk-RAQ24GF6.js";export default a();
