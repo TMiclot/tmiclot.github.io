@@ -1,1 +1,1 @@
-import{a as e,b as r}from"https://tmiclot.github.io/book/build/_shared/chunk-IMEQYZY3.js";import"https://tmiclot.github.io/book/build/_shared/chunk-GEZIJWLJ.js";import"https://tmiclot.github.io/book/build/_shared/chunk-RAQ24GF6.js";export{e as PacketModule,r as createPacketServices};
+import{a as e,b as r}from"/book//build/_shared/chunk-IMEQYZY3.js";import"/book//build/_shared/chunk-GEZIJWLJ.js";import"/book//build/_shared/chunk-RAQ24GF6.js";export{e as PacketModule,r as createPacketServices};

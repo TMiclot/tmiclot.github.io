@@ -1,1 +1,1 @@
-import{a as r,b as e}from"https://tmiclot.github.io/book/build/_shared/chunk-FFEQKOTE.js";import"https://tmiclot.github.io/book/build/_shared/chunk-GEZIJWLJ.js";import"https://tmiclot.github.io/book/build/_shared/chunk-RAQ24GF6.js";export{r as GitGraphModule,e as createGitGraphServices};
+import{a as r,b as e}from"/book//build/_shared/chunk-FFEQKOTE.js";import"/book//build/_shared/chunk-GEZIJWLJ.js";import"/book//build/_shared/chunk-RAQ24GF6.js";export{r as GitGraphModule,e as createGitGraphServices};

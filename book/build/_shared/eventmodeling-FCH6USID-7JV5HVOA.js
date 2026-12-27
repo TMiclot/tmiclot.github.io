@@ -1,1 +1,1 @@
-import{a as e,b as o}from"https://tmiclot.github.io/book/build/_shared/chunk-QHRY52Y4.js";import"https://tmiclot.github.io/book/build/_shared/chunk-GEZIJWLJ.js";import"https://tmiclot.github.io/book/build/_shared/chunk-RAQ24GF6.js";export{e as EventModelingModule,o as createEventModelingServices};
+import{a as e,b as o}from"/book//build/_shared/chunk-QHRY52Y4.js";import"/book//build/_shared/chunk-GEZIJWLJ.js";import"/book//build/_shared/chunk-RAQ24GF6.js";export{e as EventModelingModule,o as createEventModelingServices};
